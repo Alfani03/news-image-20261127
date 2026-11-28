@@ -4,7 +4,7 @@
 
 # Sum up 27 November's world news in one image
 
-One 1024x1024 newspaper-style image summing up Friday 27 November 2026: 42 date-checked stories — 3 lead stories (Kuwait drone strike kills two Italians, EU summit fails on the €45bn Ukraine loan, Marc Marquez retires from MotoGP), 12 pictured stories and 27 briefs — plus a world map with pins, a UTC timeline, a DATE CHECK box for stories that are *not* from 27 November and were deliberately left out, a region count bar, and a source footer. Every story carries a certainty tag: [CONFIRMED], [REPORTED] or [CLAIM].
+One 1024x1024 newspaper-style image summing up Friday 27 November 2026: 45 date-checked stories — 3 lead stories (Kuwait drone strike kills two Italians, EU summit fails on the €45bn Ukraine loan, Marc Marquez retires from MotoGP), 12 pictured stories and 30 briefs — plus a world map with pins, a UTC timeline, a DATE CHECK box for stories that are *not* from 27 November and were deliberately left out, a region count bar, and a source footer. Every story carries a certainty tag: [CONFIRMED], [REPORTED] or [CLAIM].
 
 Bounty: https://make.fun/bounty/news-image-20261127
 
